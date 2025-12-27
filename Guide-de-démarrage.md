@@ -1,0 +1,1 @@
+TODO: Un guide de démarrage utilisateur, illustrant les principales fonctions du logiciel
