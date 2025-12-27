@@ -1,0 +1,1 @@
+TODO: Un guide destiné aux développeurs qui auront à maintenir le code décrivant l’organisation du programme ainsi que ses pistes d’évolution à moyen terme.
