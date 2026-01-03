@@ -72,10 +72,31 @@ Le projet repose sur les dépendances suivantes :
 * fs (module natif Node.js) : 
 Utilisé pour la lecture du fichier .cru et l’écriture des fichiers de sortie (CSV, PNG, ICS).
 
-* commander;
+* commander:
 Permet de définir et analyser les options de ligne de commande (--cours, --salle, etc.).
 
-* vega / vega-lite;
+* vega / vega-lite:
 Utilisées pour la génération des graphiques synthétiques d’occupation des salles.
 
 Ces dépendances sont déclarées dans package.json.
+
+##
+## 4. Fonctionnement général du programme
+
+Le déroulement global de SRU-Tool est le suivant :
+
+* Analyse des arguments passés en ligne de commande (commander)
+
+* Lecture du fichier .cru (fs)
+
+* Parsing du contenu du fichier :
+
+1. identification des matières
+
+2. extraction des créneaux
+
+* Transformation des données en structures internes JavaScript
+
+* Exécution de la fonctionnalité correspondant à l’option CLI
+
+* Affichage des résultats ou génération de fichiers de sortie
