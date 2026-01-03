@@ -31,27 +31,37 @@ Mise en place du projet : _npm install_. Cette commande installe les dépendance
 
 L’arborescence principale du projet est la suivante : 
 .
+
 ├── node_modules/
+
 ├── tests/
+
 ├── sample.cru
+
 ├── sru-tool.js
+
 ├── package.json
+
 ├── package-lock.json
+
 ├── README.md
+
 ├── LICENSE.md
+
 └── eslintrc.json
 
+
 ### Description des éléments principaux
-* sru-tool.js
-Point d’entrée principal du programme.
+
+* sru-tool.js : Point d’entrée principal du programme.
 Il contient la logique de parsing des arguments CLI, le chargement du fichier .cru et l’exécution des fonctionnalités demandées.
-* sample.cru
+* sample.cru :
 Fichier d’exemple utilisé pour tester le programme et illustrer le format des données.
-* tests/
+* tests/ :
 Dossier contenant les tests du projet, notamment liés à la génération des fichiers iCalendar.
-* package.json
+* package.json : 
 Déclare les dépendances du projet, les scripts et les métadonnées.
-* node_modules/
+* node_modules/ : 
 Contient les dépendances installées via npm (non modifié manuellement).
 
 ##
