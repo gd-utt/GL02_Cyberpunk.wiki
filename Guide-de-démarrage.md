@@ -8,7 +8,7 @@ SRU-Tool est un outil en ligne de commande destiné à consulter, exploiter et v
 
 Ce guide s’adresse notamment :
 
-* aux étudiants et enseignants souhaitant consulter des salles, des créneaux ou générer un agenda personnel,
+* aux étudiants et enseignants souhaitant consulter des salles, des créneaux ou générer leur agenda,
 
 * aux gestionnaires ou responsables administratifs désirant analyser l’occupation des salles, vérifier la cohérence des données ou obtenir des synthèses.
 
