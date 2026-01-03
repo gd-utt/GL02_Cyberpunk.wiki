@@ -67,13 +67,9 @@ Les données utilisées par SRU-Tool sont fournies sous la forme d’un fichier 
 
 **Organisation générale**
 
-Les matières sont déclarées par une ligne commençant par +
+Les matières sont déclarées par une ligne commençant par +. Par Exemple : +GL02
 
-Exemple : +GL02
-
-Chaque créneau de cours est décrit sur une ligne distincte.
-
-Exemple de ligne de cours :  1,CM,P=30,H=L H=08:00-10:00,1,C006//
+Chaque créneau de cours est décrit sur une ligne distincte. Voici un exemple de ligne de cours :  1,CM,P=30,H=L H=08:00-10:00,1,C006//
 
 Signification des champs : 
 
@@ -84,3 +80,20 @@ Signification des champs :
 * C006 : salle
 
 Un exemple complet de fichier est fourni dans sample.cru.
+
+##
+## 6.Fonctionnalités disponibles
+
+### 6.1 Rechercher les salles associées à un type de cours
+
+Affiche les salles utilisées pour un type de cours donné (CM, TD ou TP). Ligne de commande en bash : 
+
+node sru-tool.js --cours CM emploi.cru
+
+### 6.2 Afficher les créneaux libres d’une salle
+
+Affiche les créneaux où une salle donnée est libre. Linge de code en bash : 
+
+node sru-tool.js --salle C006 emploi.cru
+
+
