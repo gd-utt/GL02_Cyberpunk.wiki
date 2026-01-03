@@ -96,4 +96,39 @@ Affiche les créneaux où une salle donnée est libre. Linge de code en bash :
 
 node sru-tool.js --salle C006 emploi.cru
 
+### 6.3 Trouver les salles libres pour un créneau donné
+
+Affiche les salles disponibles pour un créneau précis, indiqué sous la forme _<jour>/<heure_debut>/<heure_fin>_. Ligne de commande en bash : 
+
+node sru-tool.js --salleCreneau L/10:00/12:00 emploi.cru
+
+### 6.4 Connaître la capacité maximale d’une salle
+
+Affiche la capacité maximale enregistrée pour une salle. Ligne de commande en bash : 
+
+node sru-tool.js --capaciteMax C006 emploi.cru
+
+### 6.5 Vérifier la cohérence des données
+
+Vérifie la cohérence du fichier .cru (heures invalides, chevauchements de créneaux, etc.). Ligne de commande en bash : 
+
+node sru-tool.js --verif emploi.cru
+
+### 6.6 Générer une synthèse de l’occupation des salles
+
+Génère un fichier CSV et un graphique PNG représentant le taux d’occupation des salles. Ligne de commande en bash : 
+
+node sru-tool.js --genererSynthetic emploi.cru
+
+### 6.7 Classer les salles par capacité
+
+Affiche les salles triées par capacité maximale. Ligne de commande en bash : 
+
+node sru-tool.js --classement emploi.cru
+
+### 6.8 : Générer un calendrier iCalendar
+
+Génère un fichier .ics contenant les créneaux d’un cours répétés chaque semaine entre deux dates. Ligne de commande en bash : 
+
+node sru-tool.js --iCalendar GL02 2025-02-10 2025-05-20 emploi.cru
 
