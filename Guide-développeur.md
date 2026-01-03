@@ -85,18 +85,83 @@ Ces dépendances sont déclarées dans package.json.
 
 Le déroulement global de SRU-Tool est le suivant :
 
-* Analyse des arguments passés en ligne de commande (commander)
+1. Analyse des arguments passés en ligne de commande (commander)
 
-* Lecture du fichier .cru (fs)
+2. Lecture du fichier .cru (fs)
 
-* Parsing du contenu du fichier :
+3. Parsing du contenu du fichier :
 
-1. identification des matières
+* identification des matières
 
-2. extraction des créneaux
+* extraction des créneaux
 
-* Transformation des données en structures internes JavaScript
+4. Transformation des données en structures internes JavaScript
 
-* Exécution de la fonctionnalité correspondant à l’option CLI
+5. Exécution de la fonctionnalité correspondant à l’option CLI
 
-* Affichage des résultats ou génération de fichiers de sortie
+6. Affichage des résultats ou génération de fichiers de sortie
+
+##
+## 5. Gestion des fonctionnalités (vue développeur)
+
+Chaque fonctionnalité correspond à une option CLI et à un traitement spécifique dans sru-tool.js.
+
+Exemples :
+
+* --cours : filtrage des créneaux par type de cours
+
+* --salle : calcul des créneaux libres pour une salle donnée
+
+* --salleCreneau : filtrage des salles disponibles sur un intervalle donné
+
+* --capaciteMax : calcul de la capacité maximale par salle
+
+* --verif : détection d’heures invalides et de chevauchements
+
+* --genererSynthetic : génération d’un CSV et d’un graphique PNG
+
+* --classement : tri des salles par capacité
+
+* --iCalendar : génération d’un fichier .ics avec répétition hebdomadaire
+
+##
+## 6. Génération des fichiers de sortie
+
+Selon l’option utilisée, SRU-Tool peut produire :
+
+* des fichiers CSV (statistiques d’occupation),
+
+* des graphiques PNG (visualisation),
+
+* des fichiers ICS (agenda iCalendar).
+
+Les fichiers sont générés à l’aide du module fs, dans le répertoire courant. 
+
+##
+## 7. Tests
+
+Le projet SRU-Tool inclut des tests automatisés regroupés dans le dossier tests/, principalement dans le fichier sru.test.js.
+
+Ces tests exécutent le programme en mode ligne de commande à l’aide d’appels système (execSync) et utilisent le fichier sample.cru comme jeu de données de référence. Ils permettent de vérifier à la fois la sortie console du programme et la génération de fichiers sur le système de fichiers.
+
+Les fonctionnalités actuellement testées incluent notamment :
+
+* la vérification de la cohérence du fichier (--verif),
+
+* la recherche des salles associées à un type de cours (--cours),
+
+* le calcul de la capacité maximale d’une salle (--capaciteMax),
+
+* la recherche de salles libres sur un créneau (--salleCreneau),
+
+* le classement des salles par capacité (--classement),
+
+* la génération de fichiers CSV et graphiques (--genererSynthetic),
+
+* la génération d’un fichier iCalendar (--iCalendar), dont la structure minimale et le nombre d’événements sont vérifiés.
+
+Les tests effectuent également un nettoyage automatique des fichiers générés (CSV, PNG, ICS) afin d’éviter toute pollution du dépôt après exécution.
+
+Ils constituent des tests end-to-end représentatifs de l’utilisation réelle du logiciel.
+Des améliorations possibles incluent l’ajout de tests pour certaines options non couvertes, la vérification systématique de tous les fichiers générés et la gestion de cas d’erreur.
+
