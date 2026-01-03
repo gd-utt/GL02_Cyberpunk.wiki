@@ -50,8 +50,8 @@ Pour une première utilisation, les étapes suivantes sont nécessaires :
 
 Une fois ces étapes terminées, SRU-Tool est prêt à être utilisé.
 
-**
-** 4. Lancer SRU-Tool
+##
+## 4. Lancer SRU-Tool
 
 SRU-Tool se lance depuis un terminal à l’aide de la commande générique suivante : _node sru-tool.js [options] <fichier.cru>_
 
@@ -60,19 +60,20 @@ Pour afficher l’aide et la liste des options disponibles : _node sru-tool.js -
 
 Le fichier .cru à analyser doit être fourni en paramètre lors de l’exécution.
 
-**
-** 5. Format du fichier CRU
+##
+## 5. Format du fichier CRU
 
 Les données utilisées par SRU-Tool sont fournies sous la forme d’un fichier .cru.
 
 **Organisation générale**
 
 Les matières sont déclarées par une ligne commençant par +
-Exemple : _+GL02_
+
+Exemple : +GL02
 
 Chaque créneau de cours est décrit sur une ligne distincte.
 
-Exemple de ligne de cours :  _1,CM,P=30,H=L H=08:00-10:00,1,C006//_
+Exemple de ligne de cours :  1,CM,P=30,H=L H=08:00-10:00,1,C006//
 
 Signification des champs : 
 
