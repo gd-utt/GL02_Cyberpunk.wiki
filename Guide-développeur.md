@@ -1,5 +1,3 @@
-TODO: Un guide destiné aux développeurs qui auront à maintenir le code décrivant l’organisation du programme ainsi que ses pistes d’évolution à moyen terme.
-
 # _**SRU-TOOL**_
 
 Ce guide s’adresse aux développeurs amenés à maintenir, corriger ou faire évoluer le projet SRU-Tool. Il décrit :
