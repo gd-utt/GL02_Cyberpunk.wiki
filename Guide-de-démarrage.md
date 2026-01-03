@@ -13,9 +13,16 @@ Il décrit les principales fonctionnalités du logiciel du point de vue utilisat
 Les aspects techniques internes sont plutôt abordés et détaillés dans le Guide développeur.
 
 
+ ## 1. Présentation de SRU-Tool
 
-## Auteurs
-Projet réalisé par **KHIAT Magdalena**, **LACOUR Doniphan** et **APEAPEA MIGUE Yves** dans le cadre de l'unité d'enseignement GL02 à l'UTT (Université de Technologie de Troyes).
+SRU-Tool est un utilitaire en ligne de commande (CLI) développé en Node.js.
+Il permet d’exploiter des fichiers d’emplois du temps au format .cru afin d’obtenir rapidement des informations utiles concernant l’utilisation des salles et les créneaux de cours.
+
+Le logiciel repose sur une utilisation simple via le terminal et fournit :
+
+des résultats textuels directement affichés à l’écran ;
+
+des fichiers de sortie (CSV, graphiques, calendriers) selon les options utilisées.
 
 ## Licence
 Ce projet est sous la licence MIT, voir le fichier de licence pour plus de détails.
