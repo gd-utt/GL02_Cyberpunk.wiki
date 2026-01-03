@@ -12,7 +12,7 @@ Ce guide s’adresse notamment :
 Il décrit les principales fonctionnalités du logiciel du point de vue utilisateur, ainsi que les commandes nécessaires pour les utiliser.
 Les aspects techniques internes sont plutôt abordés et détaillés dans le Guide développeur.
 
-
+## 
  ## 1. Présentation de SRU-Tool
 
 SRU-Tool est un utilitaire en ligne de commande (CLI) développé en Node.js.
