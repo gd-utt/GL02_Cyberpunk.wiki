@@ -65,4 +65,17 @@ Déclare les dépendances du projet, les scripts et les métadonnées.
 Contient les dépendances installées via npm (non modifié manuellement).
 
 ##
-## 3. 
+## 3. Dépendances principales
+
+Le projet repose sur les dépendances suivantes :
+
+* fs (module natif Node.js) : 
+Utilisé pour la lecture du fichier .cru et l’écriture des fichiers de sortie (CSV, PNG, ICS).
+
+* commander;
+Permet de définir et analyser les options de ligne de commande (--cours, --salle, etc.).
+
+* vega / vega-lite;
+Utilisées pour la génération des graphiques synthétiques d’occupation des salles.
+
+Ces dépendances sont déclarées dans package.json.
